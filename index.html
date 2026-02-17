@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>تهنئة رمضان</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌙 تهنئة رمضان</h1>
+
+    <input type="file" id="imageInput" accept="حط صورتك هنا">
+    <p>حط صورتك يمعلم/ة</p>
+    
+    <button onclick="createGreeting()">إنشاء الرسالة</button>
+
+    <div id="card" class="card hidden">
+
+       
+
+        <div class="overlay">
+            <h2>كل عام وأنتم بخير 🌙</h2>
+            <p>
+                بمناسبة حلول شهر رمضان المبارك<br>
+                أسأل الله أن يملأ قلوبكم نورًا<br>
+                وبيوتكم سعادة<br>
+                وأيامكم بركة وخير<br>
+                تقبل الله منا ومنكم 🤍
+            </p>
+        </div>
+
+    </div>
+
+    <button id="downloadBtn" class="hidden" onclick="downloadCard()">
+        تحميل الرسالة
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
